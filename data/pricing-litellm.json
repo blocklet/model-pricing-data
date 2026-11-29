@@ -455,8 +455,8 @@
   "openrouter/moonshotai/kimi-k3.1-pro": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 2.403e-7,
-    "output_cost_per_token": 0.0000084023,
+    "input_cost_per_token": 2.53e-7,
+    "output_cost_per_token": 0.0000088,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/moonshotai/kimi-k3.1-pro:batch": {
@@ -490,7 +490,7 @@
   "openrouter/reflection/beam-1.0-501b-a23b": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 2.5e-7,
+    "input_cost_per_token": 3e-7,
     "output_cost_per_token": 0.000001,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
@@ -1120,8 +1120,8 @@
   "openrouter/z-ai/glm-5.2": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 6.2e-7,
-    "output_cost_per_token": 0.00000242,
+    "input_cost_per_token": 7e-9,
+    "output_cost_per_token": 0.0000068,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/z-ai/glm-5.2:batch": {
@@ -1156,7 +1156,7 @@
     "litellm_provider": "openrouter",
     "source": "official",
     "input_cost_per_token": 5e-7,
-    "output_cost_per_token": 0.0000022,
+    "output_cost_per_token": 0.00000215,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -1274,8 +1274,8 @@
   "openrouter/~moonshotai/kimi-latest": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1.824e-7,
-    "output_cost_per_token": 0.0000110055,
+    "input_cost_per_token": 1.453e-7,
+    "output_cost_per_token": 0.0000122894,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/~google/gemini-flash-latest": {
@@ -1421,8 +1421,8 @@
   "openrouter/qwen/qwen3.5-9b": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 7.5e-8,
-    "output_cost_per_token": 1.1e-7,
+    "input_cost_per_token": 8.5e-8,
+    "output_cost_per_token": 1.25e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/bytedance-seed/seed-2.0-mini": {
