@@ -652,8 +652,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.5e-7,
-    "outputCostPerToken": 5e-7
+    "inputCostPerToken": 1.05e-7,
+    "outputCostPerToken": 3.4e-7
   },
   "z-ai/glm-5.3-flash:batch": {
     "displayName": "z-ai/glm-5.3-flash:batch",
@@ -692,8 +692,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6.99e-8,
-    "outputCostPerToken": 0.0000014
+    "inputCostPerToken": 6.98e-8,
+    "outputCostPerToken": 0.00000132
   },
   "tencent/hy-mt2-7b": {
     "displayName": "tencent/hy-mt2-7b",
@@ -772,7 +772,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 5e-8,
+    "inputCostPerToken": 7e-8,
     "outputCostPerToken": 2e-7
   },
   "nvidia/nemotron-3.5-lightning:free": {
@@ -836,8 +836,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.532e-8,
-    "outputCostPerToken": 1.3596e-7
+    "inputCostPerToken": 4.56e-8,
+    "outputCostPerToken": 2.7e-7
   },
   "thinkingmachines/inkling-small": {
     "displayName": "thinkingmachines/inkling-small",
@@ -1300,8 +1300,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 8.5e-8,
-    "outputCostPerToken": 1.25e-7
+    "inputCostPerToken": 7.9e-8,
+    "outputCostPerToken": 1.16e-7
   },
   "bytedance-seed/seed-2.0-mini": {
     "displayName": "bytedance-seed/seed-2.0-mini",
@@ -1420,8 +1420,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6e-7,
-    "outputCostPerToken": 0.0000022
+    "inputCostPerToken": 4e-7,
+    "outputCostPerToken": 0.00000175
   },
   "nvidia/nemotron-3-nano-30b-a3b": {
     "displayName": "nvidia/nemotron-3-nano-30b-a3b",
@@ -1694,14 +1694,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 1.4e-7,
     "outputCostPerToken": 8e-7
-  },
-  "moonshotai/kimi-k2": {
-    "displayName": "moonshotai/kimi-k2",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 5.7e-7,
-    "outputCostPerToken": 0.0000023
   },
   "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
     "displayName": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
