@@ -1,4 +1,20 @@
 {
+  "amazon/ergo-1.0": {
+    "displayName": "amazon/ergo-1.0",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0.000001,
+    "outputCostPerToken": 0.000003
+  },
+  "scaledown/toolcall:free": {
+    "displayName": "scaledown/toolcall:free",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0,
+    "outputCostPerToken": 0
+  },
   "~google/gemini-hydrogen-latest": {
     "displayName": "~google/gemini-hydrogen-latest",
     "pricingUnit": "per-token",
@@ -12,8 +28,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.000002,
-    "outputCostPerToken": 0.00001
+    "inputCostPerToken": 0.000004,
+    "outputCostPerToken": 0.00002
   },
   "~google/gemini-neon-latest": {
     "displayName": "~google/gemini-neon-latest",
@@ -222,14 +238,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 7e-8,
     "outputCostPerToken": 5e-7
-  },
-  "particle-ai/particle-1:free": {
-    "displayName": "particle-ai/particle-1:free",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 0,
-    "outputCostPerToken": 0
   },
   "moonshotai/kimi-k3.1-pro": {
     "displayName": "moonshotai/kimi-k3.1-pro",
@@ -509,7 +517,7 @@
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
     "inputCostPerToken": 9.99e-8,
-    "outputCostPerToken": 0.000005
+    "outputCostPerToken": 0.0000044
   },
   "~deepseek/deepseek-flash-latest": {
     "displayName": "~deepseek/deepseek-flash-latest",
@@ -660,8 +668,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3.56e-8,
-    "outputCostPerToken": 8.15e-8
+    "inputCostPerToken": 1.5e-7,
+    "outputCostPerToken": 5e-7
   },
   "z-ai/glm-5.3-flash:batch": {
     "displayName": "z-ai/glm-5.3-flash:batch",
@@ -780,8 +788,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 7e-8,
-    "outputCostPerToken": 2e-7
+    "inputCostPerToken": 5e-8,
+    "outputCostPerToken": 1.6e-7
   },
   "nvidia/nemotron-3.5-lightning:free": {
     "displayName": "nvidia/nemotron-3.5-lightning:free",
@@ -1108,8 +1116,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.000002,
-    "outputCostPerToken": 0.00001
+    "inputCostPerToken": 0.000004,
+    "outputCostPerToken": 0.00002
   },
   "~moonshotai/kimi-latest": {
     "displayName": "~moonshotai/kimi-latest",
@@ -1164,8 +1172,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3.2e-7,
-    "outputCostPerToken": 0.0000032
+    "inputCostPerToken": 2.5e-7,
+    "outputCostPerToken": 0.000002
   },
   "~anthropic/claude-opus-latest": {
     "displayName": "~anthropic/claude-opus-latest",
@@ -1284,8 +1292,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 8.2e-8,
-    "outputCostPerToken": 1.21e-7
+    "inputCostPerToken": 8.5e-8,
+    "outputCostPerToken": 1.25e-7
   },
   "bytedance-seed/seed-2.0-mini": {
     "displayName": "bytedance-seed/seed-2.0-mini",
@@ -1998,14 +2006,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 0.0000025,
     "outputCostPerToken": 0.00001
-  },
-  "sao10k/l3.1-euryale-70b": {
-    "displayName": "sao10k/l3.1-euryale-70b",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 8.5e-7,
-    "outputCostPerToken": 8.5e-7
   },
   "sao10k/l3-lunaris-8b": {
     "displayName": "sao10k/l3-lunaris-8b",
