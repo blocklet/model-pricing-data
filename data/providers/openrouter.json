@@ -1,4 +1,28 @@
 {
+  "~recursive/flint-latest:free": {
+    "displayName": "~recursive/flint-latest:free",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0,
+    "outputCostPerToken": 0
+  },
+  "recursive/flint-v1.1:free": {
+    "displayName": "recursive/flint-v1.1:free",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0,
+    "outputCostPerToken": 0
+  },
+  "z-ai/glm-5.4": {
+    "displayName": "z-ai/glm-5.4",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0.0000014,
+    "outputCostPerToken": 0.0000044
+  },
   "amazon/ergo-1.0": {
     "displayName": "amazon/ergo-1.0",
     "pricingUnit": "per-token",
@@ -92,8 +116,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 5e-7,
-    "outputCostPerToken": 0.000001
+    "inputCostPerToken": 2.5e-7,
+    "outputCostPerToken": 5e-7
   },
   "thinkingmachines/inkling-2-mini": {
     "displayName": "thinkingmachines/inkling-2-mini",
@@ -134,14 +158,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 0.000001425,
     "outputCostPerToken": 0.000004275
-  },
-  "inclusionai/ling-3.2-flash": {
-    "displayName": "inclusionai/ling-3.2-flash",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 3e-7,
-    "outputCostPerToken": 9e-7
   },
   "baidu/ernie-5.5-flash-preview:free": {
     "displayName": "baidu/ernie-5.5-flash-preview:free",
@@ -254,14 +270,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 3.72e-7,
     "outputCostPerToken": 0.000005583
-  },
-  "recursive/flint-v1.0:free": {
-    "displayName": "recursive/flint-v1.0:free",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 0,
-    "outputCostPerToken": 0
   },
   "minimax/minimax-m3.1-flash": {
     "displayName": "minimax/minimax-m3.1-flash",
@@ -516,7 +524,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 9.99e-8,
+    "inputCostPerToken": 2.475e-7,
     "outputCostPerToken": 0.0000044
   },
   "~deepseek/deepseek-flash-latest": {
@@ -526,6 +534,14 @@
     "extractionMethod": "api",
     "inputCostPerToken": 2e-8,
     "outputCostPerToken": 2e-7
+  },
+  "~deepseek/deepseek-flash-latest:tee": {
+    "displayName": "~deepseek/deepseek-flash-latest:tee",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 3e-7,
+    "outputCostPerToken": 0.0000012
   },
   "inference-net/schematron-v2-turbo": {
     "displayName": "inference-net/schematron-v2-turbo",
@@ -655,6 +671,14 @@
     "inputCostPerToken": 3.56e-8,
     "outputCostPerToken": 8.15e-8
   },
+  "~z-ai/glm-flash-latest:tee": {
+    "displayName": "~z-ai/glm-flash-latest:tee",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 8e-8,
+    "outputCostPerToken": 5e-7
+  },
   "qwen/qwen3.8-flash": {
     "displayName": "qwen/qwen3.8-flash",
     "pricingUnit": "per-token",
@@ -678,6 +702,14 @@
     "extractionMethod": "api",
     "inputCostPerToken": 2.3e-8,
     "outputCostPerToken": 6.8e-8
+  },
+  "z-ai/glm-5.3-flash:tee": {
+    "displayName": "z-ai/glm-5.3-flash:tee",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 8e-8,
+    "outputCostPerToken": 5e-7
   },
   "meta/muse-spark-1.2-contributor": {
     "displayName": "meta/muse-spark-1.2-contributor",
@@ -708,8 +740,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6.98e-8,
-    "outputCostPerToken": 0.00000132
+    "inputCostPerToken": 0.0000012,
+    "outputCostPerToken": 0.000004
   },
   "tencent/hy-mt2-7b": {
     "displayName": "tencent/hy-mt2-7b",
@@ -724,7 +756,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6.99e-8,
+    "inputCostPerToken": 6.97e-8,
     "outputCostPerToken": 0.0000014
   },
   "z-ai/glm-5.3:batch": {
@@ -820,8 +852,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3e-7,
-    "outputCostPerToken": 0.0000012
+    "inputCostPerToken": 2.5e-7,
+    "outputCostPerToken": 0.0000011
   },
   "meta/muse-glimmer-30b:batch": {
     "displayName": "meta/muse-glimmer-30b:batch",
@@ -1164,8 +1196,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1e-7,
-    "outputCostPerToken": 8.9e-7
+    "inputCostPerToken": 1.11e-7,
+    "outputCostPerToken": 8.33e-7
   },
   "qwen/qwen3.6-27b": {
     "displayName": "qwen/qwen3.6-27b",
@@ -1388,8 +1420,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6e-7,
-    "outputCostPerToken": 0.000003
+    "inputCostPerToken": 5e-7,
+    "outputCostPerToken": 0.0000025
   },
   "writer/palmyra-x5": {
     "displayName": "writer/palmyra-x5",
@@ -1590,14 +1622,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 1e-7,
     "outputCostPerToken": 0.0000011
-  },
-  "moonshotai/kimi-k2-0905": {
-    "displayName": "moonshotai/kimi-k2-0905",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 6e-7,
-    "outputCostPerToken": 0.0000025
   },
   "nousresearch/hermes-4-405b": {
     "displayName": "nousresearch/hermes-4-405b",
