@@ -1,4 +1,12 @@
 {
+  "minimax/minimax-m4": {
+    "displayName": "minimax/minimax-m4",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 8e-7,
+    "outputCostPerToken": 0.0000031
+  },
   "~recursive/flint-latest:free": {
     "displayName": "~recursive/flint-latest:free",
     "pricingUnit": "per-token",
@@ -255,6 +263,14 @@
     "inputCostPerToken": 7e-8,
     "outputCostPerToken": 5e-7
   },
+  "particle-ai/particle-1:free": {
+    "displayName": "particle-ai/particle-1:free",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0,
+    "outputCostPerToken": 0
+  },
   "moonshotai/kimi-k3.1-pro": {
     "displayName": "moonshotai/kimi-k3.1-pro",
     "pricingUnit": "per-token",
@@ -292,7 +308,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.5e-7,
+    "inputCostPerToken": 3e-7,
     "outputCostPerToken": 0.000001
   },
   "prism-ml/ternary-bonsai-2-9b": {
@@ -367,14 +383,6 @@
     "inputCostPerToken": 0.000004,
     "outputCostPerToken": 0.00002
   },
-  "stepfun/step-5-preview": {
-    "displayName": "stepfun/step-5-preview",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 0.000001,
-    "outputCostPerToken": 0.0000027
-  },
   "mistralai/mistral-large-4-0": {
     "displayName": "mistralai/mistral-large-4-0",
     "pricingUnit": "per-token",
@@ -438,14 +446,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 0.000003,
     "outputCostPerToken": 0.000006
-  },
-  "upstage/solar-mini4": {
-    "displayName": "upstage/solar-mini4",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 5e-8,
-    "outputCostPerToken": 2e-7
   },
   "cohere/command-a-plus": {
     "displayName": "cohere/command-a-plus",
@@ -524,7 +524,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.475e-7,
+    "inputCostPerToken": 2.942e-7,
     "outputCostPerToken": 0.0000044
   },
   "~deepseek/deepseek-flash-latest": {
@@ -820,7 +820,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 5e-8,
+    "inputCostPerToken": 6e-8,
     "outputCostPerToken": 1.6e-7
   },
   "nvidia/nemotron-3.5-lightning:free": {
@@ -836,8 +836,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 9.5e-7,
-    "outputCostPerToken": 0.000004
+    "inputCostPerToken": 0.0000019,
+    "outputCostPerToken": 0.000006
   },
   "upstage/solar-pro4": {
     "displayName": "upstage/solar-pro4",
@@ -852,8 +852,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.5e-7,
-    "outputCostPerToken": 0.0000011
+    "inputCostPerToken": 3e-7,
+    "outputCostPerToken": 0.0000012
   },
   "meta/muse-glimmer-30b:batch": {
     "displayName": "meta/muse-glimmer-30b:batch",
@@ -1196,8 +1196,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.11e-7,
-    "outputCostPerToken": 8.33e-7
+    "inputCostPerToken": 1.16e-7,
+    "outputCostPerToken": 8.67e-7
   },
   "qwen/qwen3.6-27b": {
     "displayName": "qwen/qwen3.6-27b",
@@ -1718,14 +1718,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 2e-7,
     "outputCostPerToken": 9e-7
-  },
-  "tngtech/deepseek-r1t2-chimera": {
-    "displayName": "tngtech/deepseek-r1t2-chimera",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 0.000001,
-    "outputCostPerToken": 0.000002625
   },
   "morph/morph-v3-large": {
     "displayName": "morph/morph-v3-large",

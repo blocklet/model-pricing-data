@@ -284,6 +284,13 @@
     "model_type": "chatCompletion",
     "source_url": "https://api-docs.deepseek.com/quick_start/pricing"
   },
+  "openrouter/minimax/minimax-m4": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 8e-7,
+    "output_cost_per_token": 0.0000031,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
   "openrouter/~recursive/flint-latest:free": {
     "litellm_provider": "openrouter",
     "source": "official",
@@ -508,6 +515,13 @@
     "output_cost_per_token": 5e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
+  "openrouter/particle-ai/particle-1:free": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 0,
+    "output_cost_per_token": 0,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
   "openrouter/moonshotai/kimi-k3.1-pro": {
     "litellm_provider": "openrouter",
     "source": "official",
@@ -539,7 +553,7 @@
   "openrouter/reflection/beam-1.0-501b-a23b": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 2.5e-7,
+    "input_cost_per_token": 3e-7,
     "output_cost_per_token": 0.000001,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
@@ -606,13 +620,6 @@
     "output_cost_per_token": 0.00002,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
-  "openrouter/stepfun/step-5-preview": {
-    "litellm_provider": "openrouter",
-    "source": "official",
-    "input_cost_per_token": 0.000001,
-    "output_cost_per_token": 0.0000027,
-    "source_url": "https://openrouter.ai/api/v1/models"
-  },
   "openrouter/mistralai/mistral-large-4-0": {
     "litellm_provider": "openrouter",
     "source": "official",
@@ -667,13 +674,6 @@
     "source": "official",
     "input_cost_per_token": 0.000003,
     "output_cost_per_token": 0.000006,
-    "source_url": "https://openrouter.ai/api/v1/models"
-  },
-  "openrouter/upstage/solar-mini4": {
-    "litellm_provider": "openrouter",
-    "source": "official",
-    "input_cost_per_token": 5e-8,
-    "output_cost_per_token": 2e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/cohere/command-a-plus": {
@@ -742,7 +742,7 @@
   "openrouter/~deepseek/deepseek-pro-latest": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 2.475e-7,
+    "input_cost_per_token": 2.942e-7,
     "output_cost_per_token": 0.0000044,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
@@ -1001,7 +1001,7 @@
   "openrouter/nvidia/nemotron-3.5-lightning": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 5e-8,
+    "input_cost_per_token": 6e-8,
     "output_cost_per_token": 1.6e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
@@ -1015,8 +1015,8 @@
   "openrouter/sakana/sakana-namazu": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 9.5e-7,
-    "output_cost_per_token": 0.000004,
+    "input_cost_per_token": 0.0000019,
+    "output_cost_per_token": 0.000006,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/upstage/solar-pro4": {
@@ -1029,8 +1029,8 @@
   "openrouter/meta/muse-glimmer-30b": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 2.5e-7,
-    "output_cost_per_token": 0.0000011,
+    "input_cost_per_token": 3e-7,
+    "output_cost_per_token": 0.0000012,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/meta/muse-glimmer-30b:batch": {
@@ -1330,8 +1330,8 @@
   "openrouter/qwen/qwen3.6-35b-a3b": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1.11e-7,
-    "output_cost_per_token": 8.33e-7,
+    "input_cost_per_token": 1.16e-7,
+    "output_cost_per_token": 8.67e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/qwen/qwen3.6-27b": {
@@ -1787,13 +1787,6 @@
     "source": "official",
     "input_cost_per_token": 2e-7,
     "output_cost_per_token": 9e-7,
-    "source_url": "https://openrouter.ai/api/v1/models"
-  },
-  "openrouter/tngtech/deepseek-r1t2-chimera": {
-    "litellm_provider": "openrouter",
-    "source": "official",
-    "input_cost_per_token": 0.000001,
-    "output_cost_per_token": 0.000002625,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/morph/morph-v3-large": {
