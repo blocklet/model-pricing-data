@@ -1,46 +1,46 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-05T02:03:10.395Z",
-    "version": "2.0.262",
+    "generatedAt": "2026-12-06T02:03:23.505Z",
+    "version": "2.0.263",
     "sources": {
       "openai": {
         "url": "https://platform.openai.com/docs/pricing",
         "modelCount": 19,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-05T02:03:10.389Z"
+        "fetchedAt": "2026-12-06T02:03:23.497Z"
       },
       "anthropic": {
         "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
         "modelCount": 8,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-05T02:03:10.389Z"
+        "fetchedAt": "2026-12-06T02:03:23.497Z"
       },
       "google": {
         "url": "https://ai.google.dev/gemini-api/docs/pricing",
         "modelCount": 4,
         "method": "regex",
-        "fetchedAt": "2026-12-05T02:03:10.389Z"
+        "fetchedAt": "2026-12-06T02:03:23.497Z"
       },
       "xai": {
         "url": "https://docs.x.ai/developers/models",
         "modelCount": 0,
         "method": "regex",
-        "fetchedAt": "2026-12-05T02:03:10.389Z"
+        "fetchedAt": "2026-12-06T02:03:23.497Z"
       },
       "deepseek": {
         "url": "https://api-docs.deepseek.com/quick_start/pricing",
         "modelCount": 2,
         "method": "regex",
-        "fetchedAt": "2026-12-05T02:03:10.389Z"
+        "fetchedAt": "2026-12-06T02:03:23.497Z"
       },
       "openrouter": {
         "url": "https://openrouter.ai/models",
-        "modelCount": 271,
+        "modelCount": 266,
         "method": "api",
-        "fetchedAt": "2026-12-05T02:03:10.389Z"
+        "fetchedAt": "2026-12-06T02:03:23.497Z"
       }
     },
-    "totalModels": 304,
+    "totalModels": 299,
     "failedProviders": []
   },
   "providers": {
@@ -751,7 +751,7 @@
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
         "inputCostPerToken": 2.53e-7,
-        "outputCostPerToken": 0.0000088
+        "outputCostPerToken": 0.0000081
       },
       "moonshotai/kimi-k3.1-pro:batch": {
         "displayName": "moonshotai/kimi-k3.1-pro:batch",
@@ -1670,8 +1670,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 1.17e-7,
-        "outputCostPerToken": 8.75e-7
+        "inputCostPerToken": 1.16e-7,
+        "outputCostPerToken": 8.67e-7
       },
       "qwen/qwen3.6-27b": {
         "displayName": "qwen/qwen3.6-27b",
@@ -1928,14 +1928,6 @@
         "extractionMethod": "api",
         "inputCostPerToken": 6e-8,
         "outputCostPerToken": 2.4e-7
-      },
-      "mistralai/devstral-2512": {
-        "displayName": "mistralai/devstral-2512",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 4e-7,
-        "outputCostPerToken": 0.000002
       },
       "relace/relace-search": {
         "displayName": "relace/relace-search",
@@ -2345,14 +2337,6 @@
         "inputCostPerToken": 0.000002,
         "outputCostPerToken": 0.000008
       },
-      "mistralai/mistral-saba": {
-        "displayName": "mistralai/mistral-saba",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 2e-7,
-        "outputCostPerToken": 6e-7
-      },
       "aion-labs/aion-rp-llama-3.1-8b": {
         "displayName": "aion-labs/aion-rp-llama-3.1-8b",
         "pricingUnit": "per-token",
@@ -2441,14 +2425,6 @@
         "inputCostPerToken": 8e-7,
         "outputCostPerToken": 0.0000032
       },
-      "mistralai/mistral-large-2407": {
-        "displayName": "mistralai/mistral-large-2407",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 0.000002,
-        "outputCostPerToken": 0.000006
-      },
       "qwen/qwen-2.5-coder-32b-instruct": {
         "displayName": "qwen/qwen-2.5-coder-32b-instruct",
         "pricingUnit": "per-token",
@@ -2528,22 +2504,6 @@
         "extractionMethod": "api",
         "inputCostPerToken": 2.9e-8,
         "outputCostPerToken": 3e-8
-      },
-      "mistralai/mixtral-8x22b-instruct": {
-        "displayName": "mistralai/mixtral-8x22b-instruct",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 0.000002,
-        "outputCostPerToken": 0.000006
-      },
-      "mistralai/mistral-large": {
-        "displayName": "mistralai/mistral-large",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 0.000002,
-        "outputCostPerToken": 0.000006
       },
       "gryphe/mythomax-l2-13b": {
         "displayName": "gryphe/mythomax-l2-13b",

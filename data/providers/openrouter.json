@@ -293,7 +293,7 @@
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
     "inputCostPerToken": 2.53e-7,
-    "outputCostPerToken": 0.0000088
+    "outputCostPerToken": 0.0000081
   },
   "moonshotai/kimi-k3.1-pro:batch": {
     "displayName": "moonshotai/kimi-k3.1-pro:batch",
@@ -1212,8 +1212,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.17e-7,
-    "outputCostPerToken": 8.75e-7
+    "inputCostPerToken": 1.16e-7,
+    "outputCostPerToken": 8.67e-7
   },
   "qwen/qwen3.6-27b": {
     "displayName": "qwen/qwen3.6-27b",
@@ -1470,14 +1470,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 6e-8,
     "outputCostPerToken": 2.4e-7
-  },
-  "mistralai/devstral-2512": {
-    "displayName": "mistralai/devstral-2512",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 4e-7,
-    "outputCostPerToken": 0.000002
   },
   "relace/relace-search": {
     "displayName": "relace/relace-search",
@@ -1887,14 +1879,6 @@
     "inputCostPerToken": 0.000002,
     "outputCostPerToken": 0.000008
   },
-  "mistralai/mistral-saba": {
-    "displayName": "mistralai/mistral-saba",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 2e-7,
-    "outputCostPerToken": 6e-7
-  },
   "aion-labs/aion-rp-llama-3.1-8b": {
     "displayName": "aion-labs/aion-rp-llama-3.1-8b",
     "pricingUnit": "per-token",
@@ -1983,14 +1967,6 @@
     "inputCostPerToken": 8e-7,
     "outputCostPerToken": 0.0000032
   },
-  "mistralai/mistral-large-2407": {
-    "displayName": "mistralai/mistral-large-2407",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 0.000002,
-    "outputCostPerToken": 0.000006
-  },
   "qwen/qwen-2.5-coder-32b-instruct": {
     "displayName": "qwen/qwen-2.5-coder-32b-instruct",
     "pricingUnit": "per-token",
@@ -2070,22 +2046,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 2.9e-8,
     "outputCostPerToken": 3e-8
-  },
-  "mistralai/mixtral-8x22b-instruct": {
-    "displayName": "mistralai/mixtral-8x22b-instruct",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 0.000002,
-    "outputCostPerToken": 0.000006
-  },
-  "mistralai/mistral-large": {
-    "displayName": "mistralai/mistral-large",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 0.000002,
-    "outputCostPerToken": 0.000006
   },
   "gryphe/mythomax-l2-13b": {
     "displayName": "gryphe/mythomax-l2-13b",
