@@ -186,10 +186,10 @@
     "modelType": "chatCompletion",
     "sourceUrl": "https://developers.openai.com/api/docs/pricing",
     "extractionMethod": "regex+llm-skipped",
-    "inputCostPerToken": 0.000002,
-    "outputCostPerToken": 0.000008,
+    "inputCostPerToken": 1.5e-7,
+    "outputCostPerToken": 6e-7,
     "caching": {
-      "read": 5e-7
+      "read": 7.5e-8
     },
     "displayName": "[object Object]"
   },

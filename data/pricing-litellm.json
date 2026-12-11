@@ -124,9 +124,9 @@
   "[object-object]": {
     "litellm_provider": "openai",
     "source": "official",
-    "input_cost_per_token": 0.000002,
-    "output_cost_per_token": 0.000008,
-    "cache_read_input_token_cost": 5e-7,
+    "input_cost_per_token": 1.5e-7,
+    "output_cost_per_token": 6e-7,
+    "cache_read_input_token_cost": 7.5e-8,
     "model_type": "chatCompletion",
     "source_url": "https://developers.openai.com/api/docs/pricing"
   },
@@ -378,8 +378,8 @@
   "openrouter/~moonshotai/kimi-pro-latest": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 2.403e-7,
-    "output_cost_per_token": 0.0000081523,
+    "input_cost_per_token": 2.53e-7,
+    "output_cost_per_token": 0.0000081,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/stepfun/step-5": {
@@ -532,8 +532,8 @@
   "openrouter/tencent/hy4": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 8.34e-7,
-    "output_cost_per_token": 0.000002501,
+    "input_cost_per_token": 4.17e-7,
+    "output_cost_per_token": 0.0000012505,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/motif-technologies/motif-3": {
@@ -555,13 +555,6 @@
     "source": "official",
     "input_cost_per_token": 7e-8,
     "output_cost_per_token": 5e-7,
-    "source_url": "https://openrouter.ai/api/v1/models"
-  },
-  "openrouter/particle-ai/particle-1:free": {
-    "litellm_provider": "openrouter",
-    "source": "official",
-    "input_cost_per_token": 0,
-    "output_cost_per_token": 0,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/moonshotai/kimi-k3.1-pro": {
@@ -784,8 +777,8 @@
   "openrouter/~deepseek/deepseek-pro-latest": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1.294e-7,
-    "output_cost_per_token": 0.0000044,
+    "input_cost_per_token": 1.386e-7,
+    "output_cost_per_token": 4.158e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/~deepseek/deepseek-flash-latest": {
@@ -1009,7 +1002,7 @@
     "litellm_provider": "openrouter",
     "source": "official",
     "input_cost_per_token": 3.4e-8,
-    "output_cost_per_token": 0.00000144,
+    "output_cost_per_token": 0.00000125,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/bytedance-seed/seed-2-1-turbo": {
@@ -1337,8 +1330,8 @@
   "openrouter/~moonshotai/kimi-latest": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1.453e-7,
-    "output_cost_per_token": 0.0000122894,
+    "input_cost_per_token": 1.92e-7,
+    "output_cost_per_token": 0.0000159,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/~google/gemini-flash-latest": {
@@ -1527,7 +1520,7 @@
     "litellm_provider": "openrouter",
     "source": "official",
     "input_cost_per_token": 1.8e-7,
-    "output_cost_per_token": 0.000001725,
+    "output_cost_per_token": 0.0000015,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/qwen/qwen3.5-122b-a10b": {
@@ -1561,8 +1554,8 @@
   "openrouter/qwen/qwen3.5-397b-a17b": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 5e-7,
-    "output_cost_per_token": 0.0000036,
+    "input_cost_per_token": 4.5e-7,
+    "output_cost_per_token": 0.000003,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/minimax/minimax-m2.5": {
@@ -1750,7 +1743,7 @@
   "openrouter/qwen/qwen3-next-80b-a3b-instruct": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1e-7,
+    "input_cost_per_token": 9e-8,
     "output_cost_per_token": 0.0000011,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
