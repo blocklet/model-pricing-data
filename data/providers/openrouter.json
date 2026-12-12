@@ -108,8 +108,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.53e-7,
-    "outputCostPerToken": 0.0000081
+    "inputCostPerToken": 2.403e-7,
+    "outputCostPerToken": 0.0000081523
   },
   "stepfun/step-5": {
     "displayName": "stepfun/step-5",
@@ -236,8 +236,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.5e-7,
-    "outputCostPerToken": 5e-7
+    "inputCostPerToken": 3e-7,
+    "outputCostPerToken": 0.000001
   },
   "meta/muse-ember": {
     "displayName": "meta/muse-ember",
@@ -564,16 +564,16 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.386e-7,
-    "outputCostPerToken": 4.158e-7
+    "inputCostPerToken": 5.4912e-7,
+    "outputCostPerToken": 0.00000164736
   },
   "~deepseek/deepseek-flash-latest": {
     "displayName": "~deepseek/deepseek-flash-latest",
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2e-8,
-    "outputCostPerToken": 2e-7
+    "inputCostPerToken": 2.6e-8,
+    "outputCostPerToken": 2.6e-7
   },
   "~deepseek/deepseek-flash-latest:tee": {
     "displayName": "~deepseek/deepseek-flash-latest:tee",
@@ -716,16 +716,16 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.13e-7,
-    "outputCostPerToken": 3.82e-7
+    "inputCostPerToken": 1.5e-7,
+    "outputCostPerToken": 4.7e-7
   },
   "z-ai/glm-5.3-flash": {
     "displayName": "z-ai/glm-5.3-flash",
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.05e-7,
-    "outputCostPerToken": 3.4e-7
+    "inputCostPerToken": 7.4e-8,
+    "outputCostPerToken": 2.4e-7
   },
   "z-ai/glm-5.3-flash:batch": {
     "displayName": "z-ai/glm-5.3-flash:batch",
@@ -820,7 +820,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3.4e-8,
+    "inputCostPerToken": 6e-8,
     "outputCostPerToken": 0.00000125
   },
   "bytedance-seed/seed-2-1-turbo": {
@@ -860,8 +860,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.5e-8,
-    "outputCostPerToken": 1e-7
+    "inputCostPerToken": 5e-8,
+    "outputCostPerToken": 1.6e-7
   },
   "nvidia/nemotron-3.5-lightning:free": {
     "displayName": "nvidia/nemotron-3.5-lightning:free",
@@ -956,8 +956,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.00000125,
-    "outputCostPerToken": 0.0000050625
+    "inputCostPerToken": 0.0000012,
+    "outputCostPerToken": 0.000005
   },
   "moonshotai/kimi-k3": {
     "displayName": "moonshotai/kimi-k3",
@@ -1014,14 +1014,6 @@
     "extractionMethod": "api",
     "inputCostPerToken": 0.000003,
     "outputCostPerToken": 0.000006
-  },
-  "tencent/hy3": {
-    "displayName": "tencent/hy3",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 1.32e-7,
-    "outputCostPerToken": 5.28e-7
   },
   "sakana/fugu-ultra": {
     "displayName": "sakana/fugu-ultra",
@@ -1236,8 +1228,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.2e-7,
-    "outputCostPerToken": 9e-7
+    "inputCostPerToken": 1.1e-7,
+    "outputCostPerToken": 8.24e-7
   },
   "qwen/qwen3.6-27b": {
     "displayName": "qwen/qwen3.6-27b",
@@ -1268,8 +1260,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 9.5e-7,
-    "outputCostPerToken": 0.000004
+    "inputCostPerToken": 6.5e-7,
+    "outputCostPerToken": 0.00000341
   },
   "z-ai/glm-5.1": {
     "displayName": "z-ai/glm-5.1",
