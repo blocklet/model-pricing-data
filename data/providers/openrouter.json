@@ -20,8 +20,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3.9e-8,
-    "outputCostPerToken": 2.9e-7
+    "inputCostPerToken": 2.9e-8,
+    "outputCostPerToken": 1.75e-7
   },
   "minimax/minimax-m4": {
     "displayName": "minimax/minimax-m4",
@@ -68,8 +68,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 7.65e-7,
-    "outputCostPerToken": 0.000002385
+    "inputCostPerToken": 6.375e-7,
+    "outputCostPerToken": 0.0000019875
   },
   "scaledown/toolcall:free": {
     "displayName": "scaledown/toolcall:free",
@@ -964,8 +964,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.92e-7,
-    "outputCostPerToken": 0.0000159
+    "inputCostPerToken": 0.0000015,
+    "outputCostPerToken": 0.0000075
   },
   "moonshotai/kimi-k3:batch": {
     "displayName": "moonshotai/kimi-k3:batch",
@@ -1028,8 +1028,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 7e-9,
-    "outputCostPerToken": 0.0000058
+    "inputCostPerToken": 6.2e-7,
+    "outputCostPerToken": 0.00000242
   },
   "moonshotai/kimi-k2.7-code": {
     "displayName": "moonshotai/kimi-k2.7-code",
@@ -1228,8 +1228,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.1e-7,
-    "outputCostPerToken": 8.24e-7
+    "inputCostPerToken": 1.2e-7,
+    "outputCostPerToken": 9e-7
   },
   "qwen/qwen3.6-27b": {
     "displayName": "qwen/qwen3.6-27b",
@@ -1500,8 +1500,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4e-7,
-    "outputCostPerToken": 0.00000175
+    "inputCostPerToken": 6e-7,
+    "outputCostPerToken": 0.0000022
   },
   "nvidia/nemotron-3-nano-30b-a3b": {
     "displayName": "nvidia/nemotron-3-nano-30b-a3b",
@@ -1644,8 +1644,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.1e-7,
-    "outputCostPerToken": 0.0000019
+    "inputCostPerToken": 2e-7,
+    "outputCostPerToken": 8.8e-7
   },
   "qwen/qwen3-coder-flash": {
     "displayName": "qwen/qwen3-coder-flash",
