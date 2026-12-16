@@ -1,4 +1,28 @@
 {
+  "juice/juice-1": {
+    "displayName": "juice/juice-1",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0.000004,
+    "outputCostPerToken": 0.000022
+  },
+  "qwen/qwen3.8-flash-next": {
+    "displayName": "qwen/qwen3.8-flash-next",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 1.5e-7,
+    "outputCostPerToken": 5e-7
+  },
+  "scaledown/toolcall-fast:free": {
+    "displayName": "scaledown/toolcall-fast:free",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0,
+    "outputCostPerToken": 0
+  },
   "meta/muse-ember-1.1:free": {
     "displayName": "meta/muse-ember-1.1:free",
     "pricingUnit": "per-token",
@@ -140,8 +164,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1e-8,
-    "outputCostPerToken": 4e-8
+    "inputCostPerToken": 3e-8,
+    "outputCostPerToken": 1.2e-7
   },
   "upstage/solar-pro-4-contributor": {
     "displayName": "upstage/solar-pro-4-contributor",
@@ -236,8 +260,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3e-7,
-    "outputCostPerToken": 0.000001
+    "inputCostPerToken": 1.5e-7,
+    "outputCostPerToken": 5e-7
   },
   "meta/muse-ember": {
     "displayName": "meta/muse-ember",
@@ -436,8 +460,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3e-7,
-    "outputCostPerToken": 9e-7
+    "inputCostPerToken": 7.5e-8,
+    "outputCostPerToken": 2.25e-7
   },
   "perceptron/perceptron-mk1.5": {
     "displayName": "perceptron/perceptron-mk1.5",
@@ -564,16 +588,16 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 5.5e-7,
-    "outputCostPerToken": 0.000002
+    "inputCostPerToken": 0.00000132,
+    "outputCostPerToken": 0.00000396
   },
   "~deepseek/deepseek-flash-latest": {
     "displayName": "~deepseek/deepseek-flash-latest",
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1e-7,
-    "outputCostPerToken": 4e-7
+    "inputCostPerToken": 3e-7,
+    "outputCostPerToken": 0.0000012
   },
   "~deepseek/deepseek-flash-latest:tee": {
     "displayName": "~deepseek/deepseek-flash-latest:tee",
@@ -647,14 +671,6 @@
     "inputCostPerToken": 0.000002,
     "outputCostPerToken": 0.000006
   },
-  "inclusionai/ling-3.0-flash-vl": {
-    "displayName": "inclusionai/ling-3.0-flash-vl",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 6e-8,
-    "outputCostPerToken": 1.8e-7
-  },
   "qwen/qwen3.8-max-0902": {
     "displayName": "qwen/qwen3.8-max-0902",
     "pricingUnit": "per-token",
@@ -700,8 +716,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.2e-8,
-    "outputCostPerToken": 1.84e-7
+    "inputCostPerToken": 7.4e-8,
+    "outputCostPerToken": 2.4e-7
   },
   "~z-ai/glm-flash-latest:tee": {
     "displayName": "~z-ai/glm-flash-latest:tee",
@@ -724,8 +740,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.2e-8,
-    "outputCostPerToken": 1.84e-7
+    "inputCostPerToken": 7.4e-8,
+    "outputCostPerToken": 2.4e-7
   },
   "z-ai/glm-5.3-flash:batch": {
     "displayName": "z-ai/glm-5.3-flash:batch",
@@ -980,8 +996,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.0000015,
-    "outputCostPerToken": 0.0000075
+    "inputCostPerToken": 1.92e-7,
+    "outputCostPerToken": 0.0000159
   },
   "moonshotai/kimi-k3:batch": {
     "displayName": "moonshotai/kimi-k3:batch",
@@ -1068,8 +1084,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3e-7,
-    "outputCostPerToken": 0.0000012
+    "inputCostPerToken": 5e-7,
+    "outputCostPerToken": 0.0000022
   },
   "nvidia/nemotron-3-ultra-550b-a55b:free": {
     "displayName": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1204,8 +1220,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.0000015,
-    "outputCostPerToken": 0.0000075
+    "inputCostPerToken": 1.92e-7,
+    "outputCostPerToken": 0.0000159
   },
   "~google/gemini-flash-latest": {
     "displayName": "~google/gemini-flash-latest",
@@ -1244,8 +1260,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.17e-7,
-    "outputCostPerToken": 8.78e-7
+    "inputCostPerToken": 1.2e-7,
+    "outputCostPerToken": 9e-7
   },
   "qwen/qwen3.6-27b": {
     "displayName": "qwen/qwen3.6-27b",
@@ -1284,8 +1300,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.0000014,
-    "outputCostPerToken": 0.0000044
+    "inputCostPerToken": 9.394e-7,
+    "outputCostPerToken": 0.0000029524
   },
   "z-ai/glm-5.1:tee": {
     "displayName": "z-ai/glm-5.1:tee",
@@ -1388,8 +1404,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 8.5e-8,
-    "outputCostPerToken": 1.25e-7
+    "inputCostPerToken": 7.1e-8,
+    "outputCostPerToken": 1.04e-7
   },
   "bytedance-seed/seed-2.0-mini": {
     "displayName": "bytedance-seed/seed-2.0-mini",
@@ -1404,7 +1420,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.4e-7,
+    "inputCostPerToken": 1.5e-7,
     "outputCostPerToken": 0.000001
   },
   "qwen/qwen3.5-27b": {
@@ -1516,8 +1532,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6e-7,
-    "outputCostPerToken": 0.0000022
+    "inputCostPerToken": 4e-7,
+    "outputCostPerToken": 0.00000175
   },
   "nvidia/nemotron-3-nano-30b-a3b": {
     "displayName": "nvidia/nemotron-3-nano-30b-a3b",

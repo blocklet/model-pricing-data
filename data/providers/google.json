@@ -1,27 +1,20 @@
 {
-  "gemini-3.1-flash-image-(nano-banana-2)-🍌-{%-id=\"gemini-3.1-flash-image\"-%}": {
-    "displayName": "Gemini 3.1 Flash Image (Nano Banana 2) 🍌  {% id=\"gemini-3.1-flash-image\" %}",
+  "gemini-3.1-flash-image-(nano-banana-2)-🍌-{#gemini-3.1-flash-image}": {
+    "displayName": "Gemini 3.1 Flash Image (Nano Banana 2) 🍌 {#gemini-3.1-flash-image}",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "extractionMethod": "regex",
     "pricingUnit": "per-image",
     "modelType": "imageGeneration"
   },
-  "gemini-3.1-flash-lite-image-(nano-banana-2-lite)-🍌-{%-id=\"gemini-3.1-flash-lite-image\"-%}": {
-    "displayName": "Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite) 🍌  {% id=\"gemini-3.1-flash-lite-image\" %}",
+  "gemini-3.1-flash-lite-image-(nano-banana-2-lite)-🍌-{#gemini-3.1-flash-lite-image}": {
+    "displayName": "Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite) 🍌 {#gemini-3.1-flash-lite-image}",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "extractionMethod": "regex",
     "pricingUnit": "per-image",
     "modelType": "imageGeneration"
   },
-  "gemini-3-pro-image-(nano-banana-pro)-🍌-{%-id=\"gemini-3-pro-image\"-%}": {
-    "displayName": "Gemini 3 Pro Image (Nano Banana Pro) 🍌  {% id=\"gemini-3-pro-image\" %}",
-    "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-    "extractionMethod": "regex",
-    "pricingUnit": "per-image",
-    "modelType": "imageGeneration"
-  },
-  "gemini-2.5-flash-image-(nano-banana)-🍌-{%-id=\"gemini-2.5-flash-image\"-%}": {
-    "displayName": "Gemini 2.5 Flash Image (Nano Banana) 🍌  {% id=\"gemini-2.5-flash-image\" %}",
+  "gemini-3-pro-image-(nano-banana-pro)-🍌-{#gemini-3-pro-image}": {
+    "displayName": "Gemini 3 Pro Image (Nano Banana Pro) 🍌 {#gemini-3-pro-image}",
     "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing",
     "extractionMethod": "regex",
     "pricingUnit": "per-image",
