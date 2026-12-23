@@ -1,46 +1,46 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-22T02:03:01.465Z",
-    "version": "2.0.279",
+    "generatedAt": "2026-12-23T02:03:11.669Z",
+    "version": "2.0.280",
     "sources": {
       "openai": {
         "url": "https://platform.openai.com/docs/pricing",
         "modelCount": 20,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-22T02:03:01.459Z"
+        "fetchedAt": "2026-12-23T02:03:11.661Z"
       },
       "anthropic": {
         "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
         "modelCount": 8,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-22T02:03:01.459Z"
+        "fetchedAt": "2026-12-23T02:03:11.661Z"
       },
       "google": {
         "url": "https://ai.google.dev/gemini-api/docs/pricing",
         "modelCount": 3,
         "method": "regex",
-        "fetchedAt": "2026-12-22T02:03:01.459Z"
+        "fetchedAt": "2026-12-23T02:03:11.661Z"
       },
       "xai": {
         "url": "https://docs.x.ai/developers/models",
         "modelCount": 0,
         "method": "regex",
-        "fetchedAt": "2026-12-22T02:03:01.459Z"
+        "fetchedAt": "2026-12-23T02:03:11.661Z"
       },
       "deepseek": {
         "url": "https://api-docs.deepseek.com/quick_start/pricing",
         "modelCount": 2,
         "method": "regex",
-        "fetchedAt": "2026-12-22T02:03:01.459Z"
+        "fetchedAt": "2026-12-23T02:03:11.661Z"
       },
       "openrouter": {
         "url": "https://openrouter.ai/models",
-        "modelCount": 283,
+        "modelCount": 280,
         "method": "api",
-        "fetchedAt": "2026-12-22T02:03:01.459Z"
+        "fetchedAt": "2026-12-23T02:03:11.661Z"
       }
     },
-    "totalModels": 316,
+    "totalModels": 313,
     "failedProviders": []
   },
   "providers": {
@@ -534,14 +534,6 @@
         "inputCostPerToken": 0.0000032,
         "outputCostPerToken": 0.0000176
       },
-      "scaledown/toolcall-fast:free": {
-        "displayName": "scaledown/toolcall-fast:free",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 0,
-        "outputCostPerToken": 0
-      },
       "meta/muse-ember-1.1": {
         "displayName": "meta/muse-ember-1.1",
         "pricingUnit": "per-token",
@@ -619,8 +611,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 4.5e-7,
-        "outputCostPerToken": 0.00000135
+        "inputCostPerToken": 4.48e-7,
+        "outputCostPerToken": 0.000001357
       },
       "amazon/ergo-1.0:tee": {
         "displayName": "amazon/ergo-1.0:tee",
@@ -877,6 +869,14 @@
         "extractionMethod": "api",
         "inputCostPerToken": 7e-8,
         "outputCostPerToken": 5e-7
+      },
+      "particle-ai/particle-1:free": {
+        "displayName": "particle-ai/particle-1:free",
+        "pricingUnit": "per-token",
+        "sourceUrl": "https://openrouter.ai/api/v1/models",
+        "extractionMethod": "api",
+        "inputCostPerToken": 0,
+        "outputCostPerToken": 0
       },
       "moonshotai/kimi-k3.1-pro": {
         "displayName": "moonshotai/kimi-k3.1-pro",
@@ -1526,14 +1526,6 @@
         "inputCostPerToken": 3e-8,
         "outputCostPerToken": 1.3e-7
       },
-      "inclusionai/ling-3.0-flash": {
-        "displayName": "inclusionai/ling-3.0-flash",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 2.1e-8,
-        "outputCostPerToken": 6.3e-8
-      },
       "thinkingmachines/inkling": {
         "displayName": "thinkingmachines/inkling",
         "pricingUnit": "per-token",
@@ -1619,8 +1611,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 6.2e-7,
-        "outputCostPerToken": 0.00000242
+        "inputCostPerToken": 6.1306e-7,
+        "outputCostPerToken": 0.00000192676
       },
       "moonshotai/kimi-k2.7-code": {
         "displayName": "moonshotai/kimi-k2.7-code",
@@ -1979,8 +1971,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 6.5e-8,
-        "outputCostPerToken": 7.5e-7
+        "inputCostPerToken": 1.5e-7,
+        "outputCostPerToken": 0.000001
       },
       "qwen/qwen3.5-27b": {
         "displayName": "qwen/qwen3.5-27b",
@@ -2093,14 +2085,6 @@
         "extractionMethod": "api",
         "inputCostPerToken": 4e-7,
         "outputCostPerToken": 0.00000175
-      },
-      "nvidia/nemotron-3-nano-30b-a3b": {
-        "displayName": "nvidia/nemotron-3-nano-30b-a3b",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 6e-8,
-        "outputCostPerToken": 2.4e-7
       },
       "relace/relace-search": {
         "displayName": "relace/relace-search",
@@ -2251,16 +2235,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 1e-7,
+        "inputCostPerToken": 9e-8,
         "outputCostPerToken": 0.0000011
-      },
-      "nousresearch/hermes-4-405b": {
-        "displayName": "nousresearch/hermes-4-405b",
-        "pricingUnit": "per-token",
-        "sourceUrl": "https://openrouter.ai/api/v1/models",
-        "extractionMethod": "api",
-        "inputCostPerToken": 0.000001,
-        "outputCostPerToken": 0.000003
       },
       "mistralai/codestral-2508": {
         "displayName": "mistralai/codestral-2508",
