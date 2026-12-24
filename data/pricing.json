@@ -1,46 +1,46 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-23T02:03:11.669Z",
-    "version": "2.0.280",
+    "generatedAt": "2026-12-24T02:02:59.312Z",
+    "version": "2.0.281",
     "sources": {
       "openai": {
         "url": "https://platform.openai.com/docs/pricing",
         "modelCount": 20,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-23T02:03:11.661Z"
+        "fetchedAt": "2026-12-24T02:02:59.303Z"
       },
       "anthropic": {
         "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
         "modelCount": 8,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-23T02:03:11.661Z"
+        "fetchedAt": "2026-12-24T02:02:59.303Z"
       },
       "google": {
         "url": "https://ai.google.dev/gemini-api/docs/pricing",
         "modelCount": 3,
         "method": "regex",
-        "fetchedAt": "2026-12-23T02:03:11.661Z"
+        "fetchedAt": "2026-12-24T02:02:59.303Z"
       },
       "xai": {
         "url": "https://docs.x.ai/developers/models",
         "modelCount": 0,
         "method": "regex",
-        "fetchedAt": "2026-12-23T02:03:11.661Z"
+        "fetchedAt": "2026-12-24T02:02:59.303Z"
       },
       "deepseek": {
         "url": "https://api-docs.deepseek.com/quick_start/pricing",
         "modelCount": 2,
         "method": "regex",
-        "fetchedAt": "2026-12-23T02:03:11.661Z"
+        "fetchedAt": "2026-12-24T02:02:59.303Z"
       },
       "openrouter": {
         "url": "https://openrouter.ai/models",
-        "modelCount": 280,
+        "modelCount": 281,
         "method": "api",
-        "fetchedAt": "2026-12-23T02:03:11.661Z"
+        "fetchedAt": "2026-12-24T02:02:59.303Z"
       }
     },
-    "totalModels": 313,
+    "totalModels": 314,
     "failedProviders": []
   },
   "providers": {
@@ -531,8 +531,16 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 0.0000032,
-        "outputCostPerToken": 0.0000176
+        "inputCostPerToken": 0.000004,
+        "outputCostPerToken": 0.000022
+      },
+      "scaledown/toolcall-fast": {
+        "displayName": "scaledown/toolcall-fast",
+        "pricingUnit": "per-token",
+        "sourceUrl": "https://openrouter.ai/api/v1/models",
+        "extractionMethod": "api",
+        "inputCostPerToken": 4e-8,
+        "outputCostPerToken": 0
       },
       "meta/muse-ember-1.1": {
         "displayName": "meta/muse-ember-1.1",
@@ -611,8 +619,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 4.48e-7,
-        "outputCostPerToken": 0.000001357
+        "inputCostPerToken": 4.85e-7,
+        "outputCostPerToken": 0.000001466
       },
       "amazon/ergo-1.0:tee": {
         "displayName": "amazon/ergo-1.0:tee",
@@ -651,8 +659,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 2.298e-7,
-        "outputCostPerToken": 0.000008991
+        "inputCostPerToken": 3e-7,
+        "outputCostPerToken": 0.000008
       },
       "~moonshotai/kimi-pro-latest:tee": {
         "displayName": "~moonshotai/kimi-pro-latest:tee",
@@ -883,8 +891,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 2.298e-7,
-        "outputCostPerToken": 0.000008991
+        "inputCostPerToken": 3e-7,
+        "outputCostPerToken": 0.000008
       },
       "moonshotai/kimi-k3.1-pro:batch": {
         "displayName": "moonshotai/kimi-k3.1-pro:batch",
@@ -1147,16 +1155,16 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 3.4e-8,
-        "outputCostPerToken": 4.6e-7
+        "inputCostPerToken": 1.2e-8,
+        "outputCostPerToken": 1.2e-7
       },
       "~deepseek/deepseek-flash-latest:tee": {
         "displayName": "~deepseek/deepseek-flash-latest:tee",
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 5.5e-7,
-        "outputCostPerToken": 0.0000014
+        "inputCostPerToken": 2.1e-7,
+        "outputCostPerToken": 0.0000011
       },
       "inference-net/schematron-v2-turbo": {
         "displayName": "inference-net/schematron-v2-turbo",
@@ -1259,8 +1267,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 1.1e-7,
-        "outputCostPerToken": 6e-7
+        "inputCostPerToken": 7.5e-8,
+        "outputCostPerToken": 2.5e-7
       },
       "~z-ai/glm-flash-latest:tee": {
         "displayName": "~z-ai/glm-flash-latest:tee",
@@ -1283,8 +1291,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 1.1e-7,
-        "outputCostPerToken": 6e-7
+        "inputCostPerToken": 7.5e-8,
+        "outputCostPerToken": 2.5e-7
       },
       "z-ai/glm-5.3-flash:batch": {
         "displayName": "z-ai/glm-5.3-flash:batch",
@@ -1611,8 +1619,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 6.1306e-7,
-        "outputCostPerToken": 0.00000192676
+        "inputCostPerToken": 6.2e-7,
+        "outputCostPerToken": 0.00000242
       },
       "moonshotai/kimi-k2.7-code": {
         "displayName": "moonshotai/kimi-k2.7-code",
@@ -1635,8 +1643,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 3e-7,
-        "outputCostPerToken": 0.0000012
+        "inputCostPerToken": 2.5e-7,
+        "outputCostPerToken": 0.000002
       },
       "nvidia/nemotron-3-ultra-550b-a55b:free": {
         "displayName": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1971,7 +1979,7 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 1.5e-7,
+        "inputCostPerToken": 1.4e-7,
         "outputCostPerToken": 0.000001
       },
       "qwen/qwen3.5-27b": {
