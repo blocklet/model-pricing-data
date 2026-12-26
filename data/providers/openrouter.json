@@ -1,4 +1,12 @@
 {
+  "moonshotai/kimi-k3.2-flash": {
+    "displayName": "moonshotai/kimi-k3.2-flash",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 3e-7,
+    "outputCostPerToken": 0.0000012
+  },
   "tencent/hy4.1-flash": {
     "displayName": "tencent/hy4.1-flash",
     "pricingUnit": "per-token",
@@ -700,8 +708,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1e-8,
-    "outputCostPerToken": 1.2e-7
+    "inputCostPerToken": 2e-8,
+    "outputCostPerToken": 1e-7
   },
   "~deepseek/deepseek-flash-latest:tee": {
     "displayName": "~deepseek/deepseek-flash-latest:tee",
@@ -1572,8 +1580,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.5e-7,
-    "outputCostPerToken": 0.000003
+    "inputCostPerToken": 5e-7,
+    "outputCostPerToken": 0.0000036
   },
   "minimax/minimax-m2.5": {
     "displayName": "minimax/minimax-m2.5",
