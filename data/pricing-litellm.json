@@ -301,6 +301,13 @@
     "output_cost_per_token": 1.405e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
+  "openrouter/tencent/hy4.1-flash:tee": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 1.5e-7,
+    "output_cost_per_token": 6e-7,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
   "openrouter/subquadratic/subq-savant-1.5": {
     "litellm_provider": "openrouter",
     "source": "official",
@@ -479,8 +486,8 @@
   "openrouter/~moonshotai/kimi-pro-latest:tee": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 0.000004,
-    "output_cost_per_token": 0.00002,
+    "input_cost_per_token": 0.000002,
+    "output_cost_per_token": 0.00001,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/stepfun/step-5": {
@@ -689,8 +696,8 @@
   "openrouter/moonshotai/kimi-k3.1-pro:tee": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 0.000004,
-    "output_cost_per_token": 0.00002,
+    "input_cost_per_token": 0.000002,
+    "output_cost_per_token": 0.00001,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/minimax/minimax-m3.1-flash": {
@@ -1116,8 +1123,8 @@
   "openrouter/qwen/qwen3.8-27b": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 6e-8,
-    "output_cost_per_token": 0.00000196,
+    "input_cost_per_token": 4e-8,
+    "output_cost_per_token": 0.0000023,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/qwen/qwen3.8-27b:batch": {
@@ -1251,13 +1258,6 @@
     "source": "official",
     "input_cost_per_token": 0.00000228,
     "output_cost_per_token": 0.0000114,
-    "source_url": "https://openrouter.ai/api/v1/models"
-  },
-  "openrouter/moonshotai/kimi-k3:tee": {
-    "litellm_provider": "openrouter",
-    "source": "official",
-    "input_cost_per_token": 0.0000023,
-    "output_cost_per_token": 0.000012,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/meta/muse-spark-1.1": {
@@ -1447,13 +1447,6 @@
     "source": "official",
     "input_cost_per_token": 1.92e-7,
     "output_cost_per_token": 0.0000159,
-    "source_url": "https://openrouter.ai/api/v1/models"
-  },
-  "openrouter/~moonshotai/kimi-latest:tee": {
-    "litellm_provider": "openrouter",
-    "source": "official",
-    "input_cost_per_token": 0.0000023,
-    "output_cost_per_token": 0.000012,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/~google/gemini-flash-latest": {
@@ -1694,6 +1687,13 @@
     "output_cost_per_token": 8e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
+  "openrouter/qwen/qwen3-coder-next:tee": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 1.1e-7,
+    "output_cost_per_token": 8e-7,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
   "openrouter/moonshotai/kimi-k2.5": {
     "litellm_provider": "openrouter",
     "source": "official",
@@ -1813,6 +1813,13 @@
     "output_cost_per_token": 6e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
+  "openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 1.7e-7,
+    "output_cost_per_token": 6.5e-7,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
   "openrouter/z-ai/glm-4.6": {
     "litellm_provider": "openrouter",
     "source": "official",
@@ -1879,8 +1886,15 @@
   "openrouter/qwen/qwen3-30b-a3b-instruct-2507": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1e-7,
+    "input_cost_per_token": 9e-8,
     "output_cost_per_token": 3e-7,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
+  "openrouter/qwen/qwen3-30b-a3b-instruct-2507:tee": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 1e-7,
+    "output_cost_per_token": 3.2e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/z-ai/glm-4.5-air": {
@@ -2188,6 +2202,13 @@
     "litellm_provider": "openrouter",
     "source": "official",
     "input_cost_per_token": 2.9e-8,
+    "output_cost_per_token": 3e-8,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
+  "openrouter/mistralai/mistral-nemo:tee": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 3e-8,
     "output_cost_per_token": 3e-8,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
