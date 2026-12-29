@@ -332,7 +332,7 @@
   "openrouter/meta/muse-glimmer-1.5": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 2.9e-7,
+    "input_cost_per_token": 3e-7,
     "output_cost_per_token": 0.0000012,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
@@ -801,8 +801,8 @@
   "openrouter/inclusionai/ling-3.1-flash": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 7.5e-8,
-    "output_cost_per_token": 2.25e-7,
+    "input_cost_per_token": 4e-7,
+    "output_cost_per_token": 0.0000012,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/perceptron/perceptron-mk1.5": {
@@ -1886,8 +1886,8 @@
   "openrouter/qwen/qwen3-coder-30b-a3b-instruct": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1.5e-7,
-    "output_cost_per_token": 6e-7,
+    "input_cost_per_token": 7e-8,
+    "output_cost_per_token": 2.8e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/qwen/qwen3-30b-a3b-instruct-2507": {
@@ -1928,8 +1928,8 @@
   "openrouter/qwen/qwen3-235b-a22b-2507": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 1.4e-7,
-    "output_cost_per_token": 8e-7,
+    "input_cost_per_token": 9e-8,
+    "output_cost_per_token": 5.5e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition": {

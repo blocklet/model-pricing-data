@@ -52,7 +52,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.9e-7,
+    "inputCostPerToken": 3e-7,
     "outputCostPerToken": 0.0000012
   },
   "meta/muse-glimmer-1.5:tee": {
@@ -588,8 +588,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 7.5e-8,
-    "outputCostPerToken": 2.25e-7
+    "inputCostPerToken": 4e-7,
+    "outputCostPerToken": 0.0000012
   },
   "perceptron/perceptron-mk1.5": {
     "displayName": "perceptron/perceptron-mk1.5",
@@ -1828,8 +1828,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.5e-7,
-    "outputCostPerToken": 6e-7
+    "inputCostPerToken": 7e-8,
+    "outputCostPerToken": 2.8e-7
   },
   "qwen/qwen3-30b-a3b-instruct-2507": {
     "displayName": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -1876,8 +1876,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.4e-7,
-    "outputCostPerToken": 8e-7
+    "inputCostPerToken": 9e-8,
+    "outputCostPerToken": 5.5e-7
   },
   "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
     "displayName": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
