@@ -124,8 +124,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2e-8,
-    "outputCostPerToken": 1.5e-7
+    "inputCostPerToken": 6e-8,
+    "outputCostPerToken": 3.6e-7
   },
   "qwen/qwen4-35b-a3b:batch": {
     "displayName": "qwen/qwen4-35b-a3b:batch",
@@ -188,8 +188,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 5e-7,
-    "outputCostPerToken": 0.000001337
+    "inputCostPerToken": 4.67e-7,
+    "outputCostPerToken": 0.000001366
   },
   "amazon/ergo-1.0:tee": {
     "displayName": "amazon/ergo-1.0:tee",
@@ -324,8 +324,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3.5e-8,
-    "outputCostPerToken": 1.405e-7
+    "inputCostPerToken": 5e-8,
+    "outputCostPerToken": 2e-7
   },
   "qwen/qwen4-max": {
     "displayName": "qwen/qwen4-max",
@@ -364,8 +364,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.5e-7,
-    "outputCostPerToken": 5e-7
+    "inputCostPerToken": 1.9e-7,
+    "outputCostPerToken": 0.0000015
   },
   "thinkingmachines/inkling-2-small:tee": {
     "displayName": "thinkingmachines/inkling-2-small:tee",
@@ -724,8 +724,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2e-8,
-    "outputCostPerToken": 1e-7
+    "inputCostPerToken": 3e-7,
+    "outputCostPerToken": 0.0000012
   },
   "~deepseek/deepseek-flash-latest:tee": {
     "displayName": "~deepseek/deepseek-flash-latest:tee",
@@ -932,8 +932,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.5e-7,
-    "outputCostPerToken": 0.000002
+    "inputCostPerToken": 7.74e-8,
+    "outputCostPerToken": 0.000001554
   },
   "z-ai/glm-5.3:batch": {
     "displayName": "z-ai/glm-5.3:batch",
@@ -1172,8 +1172,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6.2e-7,
-    "outputCostPerToken": 0.00000242
+    "inputCostPerToken": 6.5e-8,
+    "outputCostPerToken": 0.0000052
   },
   "moonshotai/kimi-k2.7-code": {
     "displayName": "moonshotai/kimi-k2.7-code",
