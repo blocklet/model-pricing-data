@@ -188,8 +188,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.67e-7,
-    "outputCostPerToken": 0.000001366
+    "inputCostPerToken": 4.58e-7,
+    "outputCostPerToken": 0.000001338
   },
   "amazon/ergo-1.0:tee": {
     "displayName": "amazon/ergo-1.0:tee",
@@ -972,8 +972,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.6e-7,
-    "outputCostPerToken": 0.000002
+    "inputCostPerToken": 1.2e-7,
+    "outputCostPerToken": 0.0000015
   },
   "qwen/qwen3.8-27b:tee": {
     "displayName": "qwen/qwen3.8-27b:tee",
@@ -1836,8 +1836,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 9e-8,
-    "outputCostPerToken": 3e-7
+    "inputCostPerToken": 1e-7,
+    "outputCostPerToken": 3.2e-7
   },
   "qwen/qwen3-30b-a3b-instruct-2507:tee": {
     "displayName": "qwen/qwen3-30b-a3b-instruct-2507:tee",

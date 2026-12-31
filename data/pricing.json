@@ -1,43 +1,43 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-30T02:03:00.991Z",
-    "version": "2.0.287",
+    "generatedAt": "2026-12-31T02:03:11.829Z",
+    "version": "2.0.288",
     "sources": {
       "openai": {
         "url": "https://platform.openai.com/docs/pricing",
         "modelCount": 20,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-30T02:03:00.982Z"
+        "fetchedAt": "2026-12-31T02:03:11.822Z"
       },
       "anthropic": {
         "url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
         "modelCount": 8,
         "method": "regex+llm",
-        "fetchedAt": "2026-12-30T02:03:00.982Z"
+        "fetchedAt": "2026-12-31T02:03:11.822Z"
       },
       "google": {
         "url": "https://ai.google.dev/gemini-api/docs/pricing",
         "modelCount": 3,
         "method": "regex",
-        "fetchedAt": "2026-12-30T02:03:00.982Z"
+        "fetchedAt": "2026-12-31T02:03:11.822Z"
       },
       "xai": {
         "url": "https://docs.x.ai/developers/models",
         "modelCount": 0,
         "method": "regex",
-        "fetchedAt": "2026-12-30T02:03:00.982Z"
+        "fetchedAt": "2026-12-31T02:03:11.822Z"
       },
       "deepseek": {
         "url": "https://api-docs.deepseek.com/quick_start/pricing",
         "modelCount": 2,
         "method": "regex",
-        "fetchedAt": "2026-12-30T02:03:00.982Z"
+        "fetchedAt": "2026-12-31T02:03:11.822Z"
       },
       "openrouter": {
         "url": "https://openrouter.ai/models",
         "modelCount": 286,
         "method": "api",
-        "fetchedAt": "2026-12-30T02:03:00.982Z"
+        "fetchedAt": "2026-12-31T02:03:11.822Z"
       }
     },
     "totalModels": 319,
@@ -651,8 +651,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 4.67e-7,
-        "outputCostPerToken": 0.000001366
+        "inputCostPerToken": 4.58e-7,
+        "outputCostPerToken": 0.000001338
       },
       "amazon/ergo-1.0:tee": {
         "displayName": "amazon/ergo-1.0:tee",
@@ -1435,8 +1435,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 1.6e-7,
-        "outputCostPerToken": 0.000002
+        "inputCostPerToken": 1.2e-7,
+        "outputCostPerToken": 0.0000015
       },
       "qwen/qwen3.8-27b:tee": {
         "displayName": "qwen/qwen3.8-27b:tee",
@@ -2299,8 +2299,8 @@
         "pricingUnit": "per-token",
         "sourceUrl": "https://openrouter.ai/api/v1/models",
         "extractionMethod": "api",
-        "inputCostPerToken": 9e-8,
-        "outputCostPerToken": 3e-7
+        "inputCostPerToken": 1e-7,
+        "outputCostPerToken": 3.2e-7
       },
       "qwen/qwen3-30b-a3b-instruct-2507:tee": {
         "displayName": "qwen/qwen3-30b-a3b-instruct-2507:tee",
