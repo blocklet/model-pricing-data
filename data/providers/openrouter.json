@@ -124,8 +124,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 6e-8,
-    "outputCostPerToken": 3.6e-7
+    "inputCostPerToken": 2e-8,
+    "outputCostPerToken": 1.5e-7
   },
   "qwen/qwen4-35b-a3b:batch": {
     "displayName": "qwen/qwen4-35b-a3b:batch",
@@ -175,6 +175,14 @@
     "inputCostPerToken": 0.0000014,
     "outputCostPerToken": 0.0000044
   },
+  "z-ai/glm-5.4:tee": {
+    "displayName": "z-ai/glm-5.4:tee",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 0.0000014,
+    "outputCostPerToken": 0.0000044
+  },
   "amazon/ergo-1.0": {
     "displayName": "amazon/ergo-1.0",
     "pricingUnit": "per-token",
@@ -188,8 +196,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.58e-7,
-    "outputCostPerToken": 0.000001338
+    "inputCostPerToken": 4.4e-7,
+    "outputCostPerToken": 0.000001317
   },
   "amazon/ergo-1.0:tee": {
     "displayName": "amazon/ergo-1.0:tee",
@@ -500,8 +508,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 1.25e-7,
-    "outputCostPerToken": 4e-7
+    "inputCostPerToken": 2.6e-7,
+    "outputCostPerToken": 0.000001
   },
   "prism-ml/ternary-bonsai-2-9b": {
     "displayName": "prism-ml/ternary-bonsai-2-9b",
@@ -724,8 +732,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 3e-7,
-    "outputCostPerToken": 0.0000012
+    "inputCostPerToken": 1.5e-7,
+    "outputCostPerToken": 6e-7
   },
   "~deepseek/deepseek-flash-latest:tee": {
     "displayName": "~deepseek/deepseek-flash-latest:tee",
@@ -916,8 +924,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.0000018,
-    "outputCostPerToken": 0.00000575
+    "inputCostPerToken": 0.0000014,
+    "outputCostPerToken": 0.0000044
   },
   "tencent/hy-mt2-7b": {
     "displayName": "tencent/hy-mt2-7b",
@@ -1380,7 +1388,7 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.5e-7,
+    "inputCostPerToken": 3.2e-7,
     "outputCostPerToken": 0.0000032
   },
   "qwen/qwen3.6-27b:tee": {
@@ -1532,8 +1540,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2.6e-7,
-    "outputCostPerToken": 0.0000026
+    "inputCostPerToken": 1.95e-7,
+    "outputCostPerToken": 0.00000156
   },
   "qwen/qwen3.5-27b:tee": {
     "displayName": "qwen/qwen3.5-27b:tee",
@@ -1807,22 +1815,6 @@
     "inputCostPerToken": 9e-8,
     "outputCostPerToken": 0.0000011
   },
-  "mistralai/codestral-2508": {
-    "displayName": "mistralai/codestral-2508",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 3e-7,
-    "outputCostPerToken": 9e-7
-  },
-  "mistralai/codestral-2508:batch": {
-    "displayName": "mistralai/codestral-2508:batch",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 1.5e-7,
-    "outputCostPerToken": 4.5e-7
-  },
   "qwen/qwen3-coder-30b-a3b-instruct": {
     "displayName": "qwen/qwen3-coder-30b-a3b-instruct",
     "pricingUnit": "per-token",
@@ -2071,14 +2063,6 @@
     "inputCostPerToken": 0.000001,
     "outputCostPerToken": 0.000001
   },
-  "microsoft/phi-4": {
-    "displayName": "microsoft/phi-4",
-    "pricingUnit": "per-token",
-    "sourceUrl": "https://openrouter.ai/api/v1/models",
-    "extractionMethod": "api",
-    "inputCostPerToken": 7e-8,
-    "outputCostPerToken": 1.4e-7
-  },
   "cohere/command-r7b-12-2024": {
     "displayName": "cohere/command-r7b-12-2024",
     "pricingUnit": "per-token",
@@ -2188,8 +2172,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 2e-8,
-    "outputCostPerToken": 4e-8
+    "inputCostPerToken": 5e-8,
+    "outputCostPerToken": 8e-8
   },
   "mistralai/mistral-nemo": {
     "displayName": "mistralai/mistral-nemo",
