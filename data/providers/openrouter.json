@@ -1,4 +1,12 @@
 {
+  "river/river-1-base": {
+    "displayName": "river/river-1-base",
+    "pricingUnit": "per-token",
+    "sourceUrl": "https://openrouter.ai/api/v1/models",
+    "extractionMethod": "api",
+    "inputCostPerToken": 5e-7,
+    "outputCostPerToken": 0.0000025
+  },
   "moonshotai/kimi-k3.2-flash": {
     "displayName": "moonshotai/kimi-k3.2-flash",
     "pricingUnit": "per-token",
@@ -76,16 +84,16 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 8.4e-8,
-    "outputCostPerToken": 2.4e-7
+    "inputCostPerToken": 1.68e-7,
+    "outputCostPerToken": 4.8e-7
   },
   "mistralai/mistral-5-nano": {
     "displayName": "mistralai/mistral-5-nano",
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.2e-8,
-    "outputCostPerToken": 1.2e-7
+    "inputCostPerToken": 8.4e-8,
+    "outputCostPerToken": 2.4e-7
   },
   "nex-agi/nex-ic": {
     "displayName": "nex-agi/nex-ic",
@@ -196,8 +204,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 4.4e-7,
-    "outputCostPerToken": 0.000001317
+    "inputCostPerToken": 4.09e-7,
+    "outputCostPerToken": 0.000001226
   },
   "amazon/ergo-1.0:tee": {
     "displayName": "amazon/ergo-1.0:tee",
@@ -1420,8 +1428,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 0.00000195,
-    "outputCostPerToken": 0.0000062
+    "inputCostPerToken": 0.00000119,
+    "outputCostPerToken": 0.00000374
   },
   "z-ai/glm-5.1:tee": {
     "displayName": "z-ai/glm-5.1:tee",
@@ -1820,8 +1828,8 @@
     "pricingUnit": "per-token",
     "sourceUrl": "https://openrouter.ai/api/v1/models",
     "extractionMethod": "api",
-    "inputCostPerToken": 7e-8,
-    "outputCostPerToken": 2.8e-7
+    "inputCostPerToken": 1.5e-7,
+    "outputCostPerToken": 6e-7
   },
   "qwen/qwen3-30b-a3b-instruct-2507": {
     "displayName": "qwen/qwen3-30b-a3b-instruct-2507",

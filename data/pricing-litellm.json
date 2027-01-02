@@ -287,6 +287,13 @@
     "model_type": "chatCompletion",
     "source_url": "https://api-docs.deepseek.com/quick_start/pricing"
   },
+  "openrouter/river/river-1-base": {
+    "litellm_provider": "openrouter",
+    "source": "official",
+    "input_cost_per_token": 5e-7,
+    "output_cost_per_token": 0.0000025,
+    "source_url": "https://openrouter.ai/api/v1/models"
+  },
   "openrouter/moonshotai/kimi-k3.2-flash": {
     "litellm_provider": "openrouter",
     "source": "official",
@@ -353,15 +360,15 @@
   "openrouter/mistralai/mistral-5-flash": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 8.4e-8,
-    "output_cost_per_token": 2.4e-7,
+    "input_cost_per_token": 1.68e-7,
+    "output_cost_per_token": 4.8e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/mistralai/mistral-5-nano": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 4.2e-8,
-    "output_cost_per_token": 1.2e-7,
+    "input_cost_per_token": 8.4e-8,
+    "output_cost_per_token": 2.4e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/nex-agi/nex-ic": {
@@ -458,8 +465,8 @@
   "openrouter/amazon/ergo-1.0:batch": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 4.4e-7,
-    "output_cost_per_token": 0.000001317,
+    "input_cost_per_token": 4.09e-7,
+    "output_cost_per_token": 0.000001226,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/amazon/ergo-1.0:tee": {
@@ -1529,8 +1536,8 @@
   "openrouter/z-ai/glm-5.1": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 0.00000195,
-    "output_cost_per_token": 0.0000062,
+    "input_cost_per_token": 0.00000119,
+    "output_cost_per_token": 0.00000374,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/z-ai/glm-5.1:tee": {
@@ -1879,8 +1886,8 @@
   "openrouter/qwen/qwen3-coder-30b-a3b-instruct": {
     "litellm_provider": "openrouter",
     "source": "official",
-    "input_cost_per_token": 7e-8,
-    "output_cost_per_token": 2.8e-7,
+    "input_cost_per_token": 1.5e-7,
+    "output_cost_per_token": 6e-7,
     "source_url": "https://openrouter.ai/api/v1/models"
   },
   "openrouter/qwen/qwen3-30b-a3b-instruct-2507": {
